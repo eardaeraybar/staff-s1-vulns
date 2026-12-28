@@ -1,0 +1,10 @@
+Staff
+Copyright 2026 The Staff authors
+
+Third-party components and their licences are listed in THIRD_PARTY_NOTICES.txt.
+
+The demo data contains public records from the CISA Known Exploited Vulnerabilities catalog, EPSS scores
+from FIRST (https://www.first.org/epss) and CVE records from the CVE Program.
+
+SentinelOne is a trademark of SentinelOne, Inc. CVE is a trademark of The MITRE Corporation. Staff is not
+affiliated with or endorsed by SentinelOne, CISA, FIRST or MITRE.

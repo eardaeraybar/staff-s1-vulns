@@ -1,0 +1,16 @@
+# Builds
+/dist/
+/staff
+/.staff.new
+*.exe
+
+# Local data: never commit
+/config.json
+/data/
+*.json.gz
+*.log
+*.csv
+*.pdf
+.env*
+
+.DS_Store

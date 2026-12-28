@@ -1,0 +1,21 @@
+{
+  "listen": "127.0.0.1:8088",
+  "data_dir": "",
+  "api_token": "",
+  "epss_alert": 0.10,
+  "sentinelone": {
+    "url": "https://TENANT.sentinelone.net",
+    "site_ids": ["SITE_ID"],
+    "every_minutes": 720,
+    "critical_groups": [],
+    "critical_hosts": []
+  },
+  "notify": {
+    "console_url": "",
+    "webhooks": [
+      { "name": "SOC channel", "type": "teams", "url": "https://WORKFLOW_WEBHOOK_URL", "max_tier": 2 }
+    ],
+    "email": null
+  },
+  "every": { "kev_minutes": 60, "epss_minutes": 360 }
+}

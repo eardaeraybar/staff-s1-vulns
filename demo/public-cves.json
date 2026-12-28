@@ -1,0 +1,565 @@
+[
+ {
+  "id": "CVE-2026-125350",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2026-11-10",
+  "description": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.06206,
+  "pct": 0.93895,
+  "kev": {
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false,
+   "vendor_project": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Use-After-Free Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-416"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2026-87491",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2026-09-09",
+  "description": "Out of bounds write in V8 in Google Chrome prior to 153.0.8010.36 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: Medium)",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.03849,
+  "pct": 0.90739,
+  "kev": {
+   "date_added": "2026-09-09",
+   "due_date": "2026-09-23",
+   "ransomware": false,
+   "vendor_project": "Google",
+   "product": "Chromium V8",
+   "name": "Google Chromium V8 Out of Bounds Write Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-787"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2026-85046",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2026-09-03",
+  "description": "Type confusion in V8 in Google Chrome prior to 152.0.7977.82 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.65394,
+  "pct": 0.99295,
+  "kev": {
+   "date_added": "2026-09-04",
+   "due_date": "2026-09-18",
+   "ransomware": false,
+   "vendor_project": "Google",
+   "product": "Chromium V8",
+   "name": "Google Chromium V8 Type Confusion Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-843"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2024-3157",
+  "score": 8.3,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2024-04-10",
+  "description": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.01891,
+  "pct": 0.8082,
+  "kev": {
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-30",
+   "ransomware": false,
+   "vendor_project": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-787"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-38831",
+  "score": 7.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2023-08-23",
+  "description": "RARLAB WinRAR before 6.23 allows attackers to execute arbitrary code when a user attempts to view a benign file within a ZIP archive. The issue occurs because a ZIP archive may include a benign file (such as an ordinary .JPG file) and also a folder that has the same name as the benign file, and the contents of the folder (which may include executable content) are processed during an attempt to acc",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.99998,
+  "pct": 0.99989,
+  "kev": {
+   "date_added": "2023-08-24",
+   "due_date": "2023-09-14",
+   "ransomware": true,
+   "vendor_project": "RARLAB",
+   "product": "WinRAR",
+   "name": "RARLAB WinRAR Code Execution Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-351"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2025-8088",
+  "score": 8.4,
+  "version": "4.0",
+  "severity": "HIGH",
+  "published": "2025-08-08",
+  "description": "A path traversal vulnerability affecting the Windows version of WinRAR allows the attackers to execute arbitrary code by crafting malicious archive files. This vulnerability was exploited in the wild and was discovered by Anton Cherepanov, Peter Košinár, and Peter Strýček from ESET.",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.94287,
+  "pct": 0.99852,
+  "kev": {
+   "date_added": "2025-08-12",
+   "due_date": "2025-09-02",
+   "ransomware": true,
+   "vendor_project": "RARLAB",
+   "product": "WinRAR",
+   "name": "RARLAB WinRAR Path Traversal Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-35"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-22515",
+  "score": 10,
+  "version": "3.0",
+  "severity": "CRITICAL",
+  "published": "2023-10-04",
+  "description": "Atlassian has been made aware of an issue reported by a handful of customers where external attackers may have exploited a previously unknown vulnerability in publicly accessible Confluence Data Center and Server instances to create unauthorized Confluence administrator accounts and access Confluence instances. Atlassian Cloud sites are not affected by this vulnerability. If your Confluence site i",
+  "ssvc": [
+   "active",
+   "yes",
+   "total"
+  ],
+  "epss": 0.99995,
+  "pct": 0.99987,
+  "kev": {
+   "date_added": "2023-10-05",
+   "due_date": "2023-10-13",
+   "ransomware": true,
+   "vendor_project": "Atlassian",
+   "product": "Confluence Data Center and Server",
+   "name": "Atlassian Confluence Data Center and Server Broken Access Control Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable. Check all affected Confluence instances for evidence of compromise per vendor instructions and report any positive findings to CISA.",
+   "cwes": []
+  }
+ },
+ {
+  "id": "CVE-2023-22518",
+  "score": 10,
+  "version": "3.0",
+  "severity": "CRITICAL",
+  "published": "2023-10-31",
+  "description": "All versions of Confluence Data Center and Server are affected by this unexploited vulnerability. This Improper Authorization vulnerability allows an unauthenticated attacker to reset Confluence and create a Confluence instance administrator account. Using this account, an attacker can then perform all administrative actions that are available to Confluence instance administrator leading to - but ",
+  "ssvc": [
+   "active",
+   "yes",
+   "partial"
+  ],
+  "epss": 0.99999,
+  "pct": 0.99996,
+  "kev": {
+   "date_added": "2023-11-07",
+   "due_date": "2023-11-28",
+   "ransomware": true,
+   "vendor_project": "Atlassian",
+   "product": "Confluence Data Center and Server",
+   "name": "Atlassian Confluence Data Center and Server Improper Authorization Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-863"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-22527",
+  "score": 10,
+  "version": "3.0",
+  "severity": "CRITICAL",
+  "published": "2024-01-16",
+  "description": "A template injection vulnerability on older versions of Confluence Data Center and Server allows an unauthenticated attacker to achieve RCE on an affected instance. Customers using an affected version must take immediate action. Most recent supported versions of Confluence Data Center and Server are not affected by this vulnerability as it was ultimately mitigated during regular version updates. H",
+  "ssvc": [
+   "active",
+   "yes",
+   "total"
+  ],
+  "epss": 0.99999,
+  "pct": 0.99995,
+  "kev": {
+   "date_added": "2024-01-24",
+   "due_date": "2024-02-14",
+   "ransomware": true,
+   "vendor_project": "Atlassian",
+   "product": "Confluence Data Center and Server",
+   "name": "Atlassian Confluence Data Center and Server Template Injection Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-74"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2022-41082",
+  "score": 8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2022-10-03",
+  "description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.99999,
+  "pct": 0.99993,
+  "kev": {
+   "date_added": "2022-09-30",
+   "due_date": "2022-10-21",
+   "ransomware": true,
+   "vendor_project": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+   "required_action": "Apply updates per vendor instructions.",
+   "cwes": [
+    "CWE-502"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2022-41040",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2022-10-03",
+  "description": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.99969,
+  "pct": 0.99977,
+  "kev": {
+   "date_added": "2022-09-30",
+   "due_date": "2022-10-21",
+   "ransomware": true,
+   "vendor_project": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Server-Side Request Forgery Vulnerability",
+   "required_action": "Apply updates per vendor instructions.",
+   "cwes": [
+    "CWE-918"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-21529",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2023-02-14",
+  "description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.61563,
+  "pct": 0.99212,
+  "kev": {
+   "date_added": "2026-04-13",
+   "due_date": "2026-04-27",
+   "ransomware": true,
+   "vendor_project": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Deserialization of Untrusted Data Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-502"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-27532",
+  "score": 7.5,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2023-03-10",
+  "description": "Vulnerability in Veeam Backup & Replication component allows encrypted credentials stored in the configuration database to be obtained. This may lead to gaining access to the backup infrastructure hosts.",
+  "ssvc": [
+   "active",
+   "yes",
+   "partial"
+  ],
+  "epss": 0.80599,
+  "pct": 0.99637,
+  "kev": {
+   "date_added": "2023-08-22",
+   "due_date": "2023-09-12",
+   "ransomware": true,
+   "vendor_project": "Veeam",
+   "product": "Backup & Replication",
+   "name": "Veeam Backup & Replication Cloud Connect Missing Authentication for Critical Function Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-306"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2024-40711",
+  "score": 9.8,
+  "version": "3.0",
+  "severity": "CRITICAL",
+  "published": "2024-09-07",
+  "description": "A deserialization of untrusted data vulnerability with a malicious payload can allow an unauthenticated remote code execution (RCE).",
+  "ssvc": [
+   "active",
+   "yes",
+   "total"
+  ],
+  "epss": 0.97938,
+  "pct": 0.99908,
+  "kev": {
+   "date_added": "2024-10-17",
+   "due_date": "2024-11-07",
+   "ransomware": true,
+   "vendor_project": "Veeam",
+   "product": "Backup & Replication",
+   "name": "Veeam Backup and Replication Deserialization Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-502"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2024-9680",
+  "score": 9.8,
+  "version": "3.1",
+  "severity": "CRITICAL",
+  "published": "2024-10-09",
+  "description": "An attacker was able to achieve code execution in the content process by exploiting a use-after-free in Animation timelines. We have had reports of this vulnerability being exploited in the wild. This vulnerability affects Firefox < 131.0.2, Firefox ESR < 128.3.1, Firefox ESR < 115.16.1, Thunderbird < 131.0.1, Thunderbird < 128.3.1, and Thunderbird < 115.16.0.",
+  "ssvc": [
+   "active",
+   "yes",
+   "total"
+  ],
+  "epss": 0.23184,
+  "pct": 0.97882,
+  "kev": {
+   "date_added": "2024-10-15",
+   "due_date": "2024-11-05",
+   "ransomware": true,
+   "vendor_project": "Mozilla",
+   "product": "Firefox",
+   "name": "Mozilla Firefox Use-After-Free Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-416"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2024-4577",
+  "score": 9.8,
+  "version": "3.1",
+  "severity": "CRITICAL",
+  "published": "2024-06-09",
+  "description": "In PHP versions 8.1.* before 8.1.29, 8.2.* before 8.2.20, 8.3.* before 8.3.8, when using Apache and PHP-CGI on Windows, if the system is set up to use certain code pages, Windows may use \"Best-Fit\" behavior to replace characters in command line given to Win32 API functions. PHP CGI module may misinterpret those characters as PHP options, which may allow a malicious user to pass options to PHP bina",
+  "ssvc": [
+   "active",
+   "yes",
+   "total"
+  ],
+  "epss": 0.99977,
+  "pct": 0.99979,
+  "kev": {
+   "date_added": "2024-06-12",
+   "due_date": "2024-07-03",
+   "ransomware": true,
+   "vendor_project": "PHP Group",
+   "product": "PHP",
+   "name": "PHP-CGI OS Command Injection Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-78"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2023-45648",
+  "score": 5.3,
+  "version": "3.1",
+  "severity": "MEDIUM",
+  "published": "2023-10-10",
+  "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially crafted, invalid trailer header could cause Tomcat to treat a single request as multiple requests leading to the possibility of request smuggling when b",
+  "ssvc": [
+   "active",
+   "yes",
+   "partial"
+  ],
+  "epss": 0.36562,
+  "pct": 0.98578,
+  "kev": {
+   "date_added": "2026-12-16",
+   "due_date": "2026-12-19",
+   "ransomware": false,
+   "vendor_project": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-20"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2024-1086",
+  "score": 7.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2024-01-31",
+  "description": "A use-after-free vulnerability in the Linux kernel's netfilter: nf_tables component can be exploited to achieve local privilege escalation. The nft_verdict_init() function allows positive values as drop error within the hook verdict, and hence the nf_hook_slow() function can cause a double free vulnerability when NF_DROP is issued with a drop error which resembles NF_ACCEPT. We recommend upgrading",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.28455,
+  "pct": 0.98226,
+  "kev": {
+   "date_added": "2024-05-30",
+   "due_date": "2024-06-20",
+   "ransomware": true,
+   "vendor_project": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel Use-After-Free Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-416"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2026-124194",
+  "score": 6.5,
+  "version": "3.1",
+  "severity": "MEDIUM",
+  "published": "2026-11-10",
+  "description": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
+  "ssvc": [
+   "active",
+   "no",
+   "partial"
+  ],
+  "epss": 0.27802,
+  "pct": 0.98191,
+  "kev": {
+   "date_added": "2026-11-10",
+   "due_date": "2026-11-24",
+   "ransomware": false,
+   "vendor_project": "Microsoft",
+   "product": "Office",
+   "name": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": [
+    "CWE-356"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2020-0618",
+  "score": 9.8,
+  "version": "3.1",
+  "severity": "CRITICAL",
+  "published": "2020-02-11",
+  "description": "A remote code execution vulnerability exists in Microsoft SQL Server Reporting Services when it incorrectly handles page requests, aka 'Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability'.",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.99046,
+  "pct": 0.99932,
+  "kev": {
+   "date_added": "2024-09-18",
+   "due_date": "2024-10-09",
+   "ransomware": true,
+   "vendor_project": "Microsoft",
+   "product": "SQL Server",
+   "name": "Microsoft SQL Server Reporting Services Remote Code Execution Vulnerability",
+   "required_action": "Apply mitigations per vendor instructions or discontinue use of the product if mitigations are unavailable.",
+   "cwes": [
+    "CWE-502"
+   ]
+  }
+ },
+ {
+  "id": "CVE-2019-1068",
+  "score": 8.8,
+  "version": "3.1",
+  "severity": "HIGH",
+  "published": "2019-07-15",
+  "description": "A remote code execution vulnerability exists in Microsoft SQL Server when it incorrectly handles processing of internal functions, aka 'Microsoft SQL Server Remote Code Execution Vulnerability'.",
+  "ssvc": [
+   "active",
+   "no",
+   "total"
+  ],
+  "epss": 0.57273,
+  "pct": 0.99118,
+  "kev": {
+   "date_added": "2026-08-26",
+   "due_date": "2026-08-29",
+   "ransomware": false,
+   "vendor_project": "Microsoft",
+   "product": "SQL Server",
+   "name": "Microsoft SQL Server Remote Code Execution Vulnerability",
+   "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+   "cwes": []
+  }
+ }
+]
